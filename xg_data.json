@@ -1,0 +1,40 @@
+{
+  "premierLeague": {
+    "ARS": {"name": "Arsenal", "att": 1.238, "def": 0.742},
+    "MCI": {"name": "Man City", "att": 1.291, "def": 0.789},
+    "LIV": {"name": "Liverpool", "att": 1.269, "def": 0.754},
+    "CHE": {"name": "Chelsea", "att": 1.161, "def": 0.823},
+    "TOT": {"name": "Tottenham", "att": 1.218, "def": 0.831},
+    "MUN": {"name": "Man United", "att": 1.146, "def": 0.817},
+    "NEW": {"name": "Newcastle", "att": 1.142, "def": 0.846},
+    "BHA": {"name": "Brighton", "att": 1.128, "def": 0.859},
+    "AVL": {"name": "Aston Villa", "att": 1.121, "def": 0.837},
+    "WHU": {"name": "West Ham", "att": 1.094, "def": 0.882},
+    "BOU": {"name": "Bournemouth", "att": 1.088, "def": 0.895},
+    "BRE": {"name": "Brentford", "att": 1.072, "def": 0.901},
+    "CRY": {"name": "Crystal Palace", "att": 1.061, "def": 0.914},
+    "FUL": {"name": "Fulham", "att": 1.054, "def": 0.923},
+    "NFO": {"name": "Nottingham Forest", "att": 1.048, "def": 0.931},
+    "EVE": {"name": "Everton", "att": 1.032, "def": 0.945},
+    "WOL": {"name": "Wolves", "att": 1.025, "def": 0.958},
+    "BUR": {"name": "Burnley", "att": 0.900, "def": 1.050},
+    "SUN": {"name": "Sunderland", "att": 0.950, "def": 1.020},
+    "LEE": {"name": "Leeds", "att": 0.980, "def": 1.010}
+  },
+  "championsLeague": {
+    "RMA": {"name": "Real Madrid", "att": 1.45, "def": 0.65},
+    "FCB": {"name": "Barcelona", "att": 1.38, "def": 0.70},
+    "BAY": {"name": "Bayern Munich", "att": 1.42, "def": 0.68},
+    "PSG": {"name": "Paris Saint-Germain", "att": 1.35, "def": 0.72},
+    "JUV": {"name": "Juventus", "att": 1.25, "def": 0.75},
+    "ATM": {"name": "Atletico Madrid", "att": 1.28, "def": 0.74},
+    "ARS": {"name": "Arsenal", "att": 1.38, "def": 0.70},
+    "MCI": {"name": "Man City", "att": 1.45, "def": 0.65}
+  },
+  "worldCup2026": {
+    "ARG": {"name": "Argentina", "att": 1.35, "def": 0.70},
+    "FRA": {"name": "France", "att": 1.38, "def": 0.68},
+    "BRA": {"name": "Brazil", "att": 1.32, "def": 0.72},
+    "ENG": {"name": "England", "att": 1.28, "def": 0.74}
+  }
+}
